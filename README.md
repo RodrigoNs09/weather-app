@@ -1,17 +1,23 @@
-# weather_app
+# Weather App — Previsão do Tempo
 
-A new Flutter project.
+App de previsão do tempo desenvolvido em Flutter que consome a API da OpenWeatherMap em tempo real, exibindo informações climáticas de qualquer cidade do mundo.
 
-## Getting Started
+## Funcionalidades
 
-This project is a starting point for a Flutter application.
+- Busca de clima por nome de cidade
+- Temperatura atual, mínima e máxima
+- Sensação térmica e umidade
+- Velocidade do vento
+- Condição climática com ícone em tempo real
+- Tratamento de erros (cidade não encontrada, falha de conexão)
+- Interface responsiva para Web e Mobile   |
 
-A few resources to get you started if this is your first Flutter project:
+## API utilizada
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- [OpenWeatherMap](https://openweathermap.org/api) — API gratuita com dados climáticos em tempo real
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Autor
+
+**Rodrigo Nascimento da Silva**
+- GitHub: [@RodrigoNs09](https://github.com/RodrigoNs09)
+- E-mail: rodrigotw.com.br@gmail.com
